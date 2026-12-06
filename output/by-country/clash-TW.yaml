@@ -5,6 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  server: 103.246.219.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
+    short-id: dd15c2dcc096ae67
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  server: 156.245.236.104
+  port: 59317
+  udp: true
+  type: vless
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   server: 103.246.219.152
   port: 443
   udp: true
@@ -16,31 +38,14 @@ proxies:
     public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
     short-id: 5524f861c3b5d537
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
-  server: 103.115.109.49
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
+  client-fingerprint: firefox
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
   server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: css.rbxcdn.com
+  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
