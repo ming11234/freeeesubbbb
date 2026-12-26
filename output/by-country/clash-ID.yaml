@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
-  server: 87.229.48.15
+  server: 87.229.48.6
   port: 11371
   udp: true
   type: vmess
@@ -40,9 +40,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   udp: true
   type: vmess
@@ -53,7 +53,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: 87.229.48.17
+  server: 87.229.48.8
   port: 1270
   udp: true
   type: vmess
@@ -64,7 +64,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 06 - xiaohe
-  server: 87.229.48.8
+  server: 87.229.48.17
   port: 1270
   udp: true
   type: vmess
