@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.16.230.132",
+      "tag": "🇦🇱 AL 01 - xiaohe",
+      "server": "11a3aet.al1.safetunn.shop",
       "server_port": 443,
-      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
+      "uuid": "3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
-        "insecure": false,
+        "server_name": "11a3aet.al1.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/AXiiovrXQp",
-        "headers": {
-          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI",
+          "short_id": "8a554f2a5bffb13f"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇦🇱 AL 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇦🇱 AL 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
